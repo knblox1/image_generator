@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Image Generator</title>
+    
+</head>
+
+<body>
+    <div class="container">
+        <h1>AI Image Generator</h1>
+
+        <form action="/image_generator" method="POST">
+            
+            <textarea name="pmt" placeholder="Describe your image...">{{ prompt_value }}</textarea>
+            <br>
+            <button type="submit">Generate Image</button>
+        </form>
+
+        {% for img_path in img_path_list %}
+        <div class="output">
+            <h3>Generated Image:</h3>
+            <img src="{{ img_path }}" alt="Generated Image">
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>
+    
